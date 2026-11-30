@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Ashutosh Yadav 👋
+**Cybersecurity Engineer | SIEM Detection Engineering • VAPT • Cloud & Application Security**
 
-<!--
-**Ashutoshcyber/Ashutoshcyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🛡️ Focused on SIEM rule authoring (Wazuh), log analysis, alert triage, and manual web/API penetration testing.
+- 🔍 Hands-on with MITRE ATT&CK mapping, OWASP Top 10 exploitation, AWS infrastructure, and Python/Bash automation.
+- 📫 Reach me at **yadavashutosh9263@gmail.com** | [LinkedIn](https://www.linkedin.com/in/ashutoshyadav17/)
 
-Here are some ideas to get you started:
+#### Core Security Stack
+- **SIEM & SOC:** Wazuh (Custom XML Rules), Log Analysis, MITRE ATT&CK, Email Header Analysis, Windows Event Logs
+- **Offensive & VAPT:** Burp Suite Pro, SQLMap, Nmap, Nessus, Wireshark, OWASP Top 10
+- **Cloud & Engineering:** AWS (CloudTrail, EC2), Linux (Kali), Docker, Python, Bash, Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
