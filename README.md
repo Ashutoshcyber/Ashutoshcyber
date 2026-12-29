@@ -18,6 +18,7 @@ Hands-on cybersecurity practitioner specializing in manual Web & REST API VAPT, 
 | **[infra-recon-automation](https://github.com/Ashutoshcyber/infra-recon-automation)** | Defensive DNS posture, HTTP security header baseline & local SMB/SMTP exposure audit templates | Python, Bash, JSON |
 | **[wazuh-custom-detection-rules](https://github.com/Ashutoshcyber/wazuh-custom-detection-rules)** | Custom Wazuh XML detection rules mapped to MITRE ATT&CK + alert triage playbook | Wazuh, XML, Linux |
 | **[ai-security-research](https://github.com/Ashutoshcyber/ai-security-research)** | LLM risk assessment framework, AI-assisted security triage workflow & output guardrails validator | Python, OWASP LLM Risk Areas |
+| **[web-api-ai-pentesting-lab](https://github.com/Ashutoshcyber/web-api-ai-pentesting-lab)** | Unified Web UI, REST API AuthN/AuthZ matrix & AI/LLM guardrail lab with automated reporting | Python, Burp Suite Pro, REST APIs, LLM Guardrails |
 
 ## Professional Experience
 - **Penetration Testing & Detection Intern** — InfoZ IT Solutions / Treks Academy *(Aug 2026 – Present)*
